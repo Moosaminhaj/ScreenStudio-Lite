@@ -1,0 +1,29 @@
+{
+  "name": "screenstudio-lite",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Local screen recording and motion editing for Windows",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc && vite build && powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/build.ps1",
+    "start": "npm run build && start \"\" release\\ScreenStudioLite.exe",
+    "test": "tsx --test tests/*.test.ts",
+    "smoke": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/smoke.ps1"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.5",
+    "lucide-react": "^0.545.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@seankit/ffmpeg-win32-x64": "9.0.2",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "prettier": "^3.10.3",
+    "tsx": "^4.20.6",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.0"
+  }
+}
