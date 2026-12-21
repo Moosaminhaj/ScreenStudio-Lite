@@ -1,1 +1,6 @@
-export default { build: { outDir: 'release/ui' } }
+export default {
+  base: '/ScreenStudio-Lite/',
+  build: {
+    outDir: 'release/ui'
+  }
+}
